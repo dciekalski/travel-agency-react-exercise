@@ -1,4 +1,8 @@
+import { useNavigate } from 'react-router';
+
 const NotFound = () => {
+	const navigate = useNavigate();
+	const handleClick = () => navigate(-1);
 	return (
 		<div className='flex flex-col items-center'>
 			<h1 className='text-[10rem] font-extrabold lg:text-[16rem] text-transparent bg-linear-to-r from-[#6054e8] to-[#f8485e] bg-clip-text'>
@@ -10,7 +14,9 @@ const NotFound = () => {
 					😢
 				</span>
 			</p>
-			<button className='btn btn-primary mt-4'>Go Back</button>
+			<button
+				onClick={handleClick}
+				className='btn btn-primary mt-4'>Go Back</button>
 		</div>
 	);
 };

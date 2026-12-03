@@ -4,14 +4,22 @@ import Contact from './pages/Contact';
 import Destinations from './pages/Destinations';
 import SingleDest from './pages/SingleDest';
 import NotFound from './pages/NotFound';
+import { BrowserRouter, Route, Routes } from 'react-router';
 
 function App() {
-	return <Home />;
-	// return <About />;
-	// return <Contact />;
-	// return <Destinations />;
-	// return <SingleDest />;
-	// return <NotFound />;
-}
+	return (
+	<BrowserRouter>
+		<Routes>
+			<Route path="/" element={<Home />}/>
+			<Route path="about" element={<About />}/>
+			<Route path="contact" element={<Contact />} />
+			<Route path="destinations" element={<Destinations />} />
+			<Route path="destinations/:slug" element={<SingleDest />} />
+			<Route path="*" element={<NotFound />} />
+		</Routes>
+	</BrowserRouter>
+	);
+};
 
 export default App;
+

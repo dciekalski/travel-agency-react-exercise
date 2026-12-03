@@ -1,9 +1,10 @@
 import { destinations } from '../data/destinations';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import { useParams } from 'react-router';
 
 const SingleDest = () => {
-	const slug = 'tokyo';
+	const { slug } = useParams();
 
 	const destination = destinations.find((d) => d.slug === slug);
 
