@@ -1,7 +1,5 @@
 
-import Search from '../components/Search';
-import WhyBook from '../components/WhyBook';
-import PopDests from '../components/PopDests';
+import { Search, WhyBook, PopDests } from '@/components';
 
 const Home = () => {
 	return (

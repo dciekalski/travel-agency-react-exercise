@@ -1,5 +1,7 @@
-import { destinations } from '../data/destinations';
-import DestCard from './DestCard';
+import { destinations } from '@/data';
+import DestCard from '../shared/DestCard';
+
+
 const PopDests = () => {
 	return (
 		<section className='space-y-6 px-4'>

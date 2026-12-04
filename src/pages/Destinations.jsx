@@ -1,5 +1,6 @@
-import { destinations } from '../data/destinations';
-import DestCard from '../components/DestCard';
+import { DestCard } from '@/components';
+import { destinations } from '@/data';
+
 
 const Destinations = () => {
 	return (

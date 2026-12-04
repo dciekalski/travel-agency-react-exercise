@@ -1,6 +1,4 @@
-import { destinations } from '../data/destinations';
-
-
+import { destinations } from '@/data';
 import { useParams } from 'react-router';
 
 const SingleDest = () => {
